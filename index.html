@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bánh tráng nướng Bà Thảo tại Liên Chiểu, Đà Nẵng. Bánh nóng giòn, thơm ngon, nhận đặt hàng và giao gần nhà.">
+<title>Bánh Tráng Nướng Bà Thảo | Đà Nẵng</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  color: #34251d;
+  background: #fffaf4;
+}
+
+header {
+  height: 76px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 12px #0000000a;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 800;
+  color: #bd4c20;
+}
+
+nav {
+  display: flex;
+  gap: 28px;
+}
+
+nav a {
+  color: #443126;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+nav a:hover { color: #c45222; }
+
+.hero {
+  min-height: 530px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 20px;
+  background:
+    linear-gradient(120deg, #fff0d8, #f8d7ae);
+}
+
+.hero-content { max-width: 750px; }
+
+.tag {
+  color: #a7471c;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 7vw, 70px);
+  line-height: 1.12;
+  color: #71351e;
+  margin: 23px 0;
+}
+
+.hero p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #725542;
+  max-width: 580px;
+  margin: auto;
+}
+
+.btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background: #b94b20;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 30px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: .25s;
+}
+
+.btn:hover {
+  background: #873416;
+  transform: translateY(-3px);
+}
+
+.menu-section {
+  padding: 85px 8%;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.heading span {
+  color: #bd5427;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.heading h2 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  color: #63341f;
+  margin: 12px 0;
+}
+
+.heading p {
+  color: #917968;
+  font-size: 14px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.product {
+  background: #fff;
+  border: 1px solid #f0e5d9;
+  overflow: hidden;
+  border-radius: 9px;
+  transition: .25s;
+}
+
+.product:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px #59331b12;
+}
+
+.product-image {
+  height: 210px;
+  background: #f6e5d1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 65px;
+}
+
+.product-info {
+  padding: 22px 16px;
+}
+
+.product-info h3 {
+  font-size: 17px;
+  margin-bottom: 9px;
+  color: #513222;
+}
+
+.product-info p {
+  color: #98806c;
+  font-size: 13px;
+}
+
+.about {
+  background: #f8eee2;
+  padding: 75px 8%;
+  text-align: center;
+}
+
+.about h2 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  color: #713b24;
+  margin-bottom: 20px;
+}
+
+.about p {
+  max-width: 650px;
+  margin: auto;
+  color: #806957;
+  line-height: 1.9;
+}
+
+.contact {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-family: Georgia, serif;
+  font-size: 35px;
+  color: #713b24;
+  margin-bottom: 15px;
+}
+
+.contact p {
+  color: #8b7666;
+  line-height: 1.8;
+}
+
+.contact-box {
+  background: white;
+  border: 1px solid #eee0d1;
+  border-radius: 8px;
+  max-width: 520px;
+  margin: 30px auto 0;
+  padding: 30px;
+}
+
+.contact-box h3 { margin-bottom: 10px; }
+
+footer {
+  padding: 35px 20px;
+  background: #3e291e;
+  color: white;
+  text-align: center;
+}
+
+footer p {
+  color: #cdb8a7;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+@media(max-width: 850px) {
+  .products { grid-template-columns: repeat(2, 1fr); }
+  header { padding: 0 5%; }
+  nav { gap: 14px; }
+}
+
+@media(max-width: 480px) {
+  header { height: 65px; }
+  .logo { font-size: 17px; }
+  nav { gap: 10px; }
+  nav a { font-size: 11px; }
+  .products { gap: 12px; }
+  .product-image { height: 135px; }
+  .product-info { padding: 14px 10px; }
+  .product-info h3 { font-size: 14px; }
+  .heading h2 { font-size: 29px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">BÀ THẢO</div>
+  <nav>
+    <a href="#home">Trang chủ</a>
+    <a href="#menu">Thực đơn</a>
+    <a href="#contact">Liên hệ</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">HƯƠNG VỊ NHÀ LÀM</div>
+    <h1>Bánh Tráng Nướng<br>Bà Thảo</h1>
+    <p>
+      Thơm ngon trong từng chiếc bánh,
+      nóng giòn và hấp dẫn.
+      Ghé Bà Thảo thưởng thức món ăn vặt yêu thích nhé!
+    </p>
+    <a href="#menu" class="btn">KHÁM PHÁ THỰC ĐƠN</a>
+  </div>
+</section>
+
+<section class="menu-section" id="menu">
+  <div class="heading">
+    <span>MENU BÀ THẢO</span>
+    <h2>Thực đơn của quán</h2>
+    <p>Những món bánh tráng nướng hấp dẫn</p>
+  </div>
+
+  <div class="products">
+
+    <div class="product">
+      <div class="product-image">🌶️</div>
+      <div class="product-info">
+        <h3>Bánh tráng nướng bò khô</h3>
+        <p>Đậm đà, thơm ngon</p>
+      </div>
+    </div>
+
+    <div class="product">
+      <div class="product-image">🦐</div>
+      <div class="product-info">
+        <h3>Bánh tráng nướng ruốc</h3>
+        <p>Hấp dẫn, giòn thơm</p>
+      </div>
+    </div>
+
+    <div class="product">
+      <div class="product-image">🧀</div>
+      <div class="product-info">
+        <h3>Bánh tráng pate</h3>
+        <p>Béo thơm, cuốn hút</p>
+      </div>
+    </div>
+
+    <div class="product">
+      <div class="product-image">🍳</div>
+      <div class="product-info">
+        <h3>Bánh tráng trứng</h3>
+        <p>Nóng giòn mỗi ngày</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="about">
+  <h2>Bánh Tráng Nướng Bà Thảo</h2>
+  <p>
+    Quán bánh tráng nhà làm tại Liên Chiểu, Đà Nẵng.
+    Bà Thảo luôn mong muốn mang đến những chiếc bánh
+    thơm ngon cùng sự phục vụ tận tình cho khách hàng.
+  </p>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Ghé quán hoặc đặt bánh nhé!</h2>
+  <p>Phục vụ khách hàng tại khu vực Liên Chiểu, Đà Nẵng.</p>
+
+  <div class="contact-box">
+    <h3>📍 Địa điểm</h3>
+    <p>Liên Chiểu, Đà Nẵng</p>
+    <h3 style="margin-top:22px">💬 Đặt hàng qua Zalo</h3>
+    <p>Thông tin Zalo sẽ được cập nhật.</p>
+  </div>
+</section>
+
+<footer>
+  <h3>BÁNH TRÁNG NƯỚNG BÀ THẢO</h3>
+  <p>Liên Chiểu - Đà Nẵng</p>
+  <p>© 2026 Bánh Tráng Nướng Bà Thảo</p>
+</footer>
+
+</body>
+</html>
